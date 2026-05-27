@@ -183,7 +183,180 @@
 
 ---
 
-## Фаза 3: Оптимізація & Масштабування (Майбутнє)
+## Фаза 3: Mainnet Deploy & Git Integration (Майбутнє)
+
+### Мета
+Розгорнути платформу на BNB Smart Chain Mainnet та інтегрувати Backend зі смарт-контрактами через Git/GitHub Actions.
+
+### Що буде реалізовано
+
+#### 1. Mainnet Deployment
+- [ ] Деплой смарт-контрактів на BNB Smart Chain Mainnet
+- [ ] Верифікація контрактів на BscScan
+- [ ] Конфігурація mainnet RPC endpoints
+- [ ] Міграція даних з testnet на mainnet
+- [ ] Безпечне управління приватними ключами (mainnet)
+
+#### 2. Backend - Smart Contract Integration
+- [ ] Інтеграція NestJS Backend зі смарт-контрактами
+- [ ] Event listeners для contract events (Donation, Refund, NFT Mint)
+- [ ] Синхронізація даних між blockchain та PostgreSQL
+- [ ] Webhook notifications для фронтенду
+- [ ] Gas estimation та optimization
+
+#### 3. Git/GitHub Actions CI/CD
+- [ ] Автоматичний деплой контрактів через GitHub Actions
+- [ ] Automated testing перед деплоєм
+- [ ] Security checks (Slither, MythX)
+- [ ] Environment management (testnet vs mainnet)
+- [ ] Rollback procedures
+
+#### 4. Security & Monitoring
+- [ ] Audit смарт-контрактів перед mainnet
+- [ ] Rate limiting для API endpoints
+- [ ] DDoS protection
+- [ ] Real-time monitoring (alerts, logs)
+- [ ] Incident response plan
+
+### Технічний Стек
+- **Blockchain:** BNB Smart Chain Mainnet
+- **CI/CD:** GitHub Actions
+- **Security:** Slither, MythX, OpenZeppelin Defender
+- **Monitoring:** Sentry, Grafana
+- **Gas Optimization:** Etherscan Gas Tracker
+
+### Часова Шкала
+- **Фаза 3.1:** Mainnet Setup (1-2 тижні)
+- **Фаза 3.2:** Backend Integration (2-3 тижні)
+- **Фаза 3.3:** CI/CD Pipeline (1-2 тижні)
+- **Фаза 3.4:** Security Audit (2-3 тижні)
+- **Фаза 3.5:** Testing & Launch (1-2 тижні)
+
+**Загальний час:** 7-12 тижнів
+
+---
+
+## Фаза 4: Scaling & opBNB Migration (Майбутнє)
+
+### Мета
+Мігрувати на opBNB (L2) для дешевших транзакцій та масштабування платформи.
+
+### Що буде реалізовано
+
+#### 1. opBNB Migration
+- [ ] Деплой контрактів на opBNB (Layer 2)
+- [ ] Міграція даних з BSC L1 на opBNB
+- [ ] Bridge для USDC між L1 та L2
+- [ ] Gas optimization для L2
+- [ ] Backward compatibility з L1
+
+#### 2. Binance Greenfield Integration
+- [ ] Міграція з IPFS на Binance Greenfield
+- [ ] Децентралізоване сховище документів
+- [ ] Access control для приватних даних
+- [ ] CDN для швидкого доступу
+
+#### 3. AI Analytics
+- [ ] Детекція аномалій у витратах
+- [ ] Predictive analytics для кампаній
+- [ ] Fraud detection
+- [ ] Risk scoring для отримувачів
+
+#### 4. GPS & Biometric Verification
+- [ ] GPS верифікація доставки допомоги
+- [ ] Biometric ID для отримувачів
+- [ ] Geofencing для кампаній
+- [ ] Real-time tracking
+
+### Технічний Стек
+- **L2:** opBNB (Optimism-based)
+- **Storage:** Binance Greenfield
+- **AI:** TensorFlow / PyTorch
+- **GPS:** Mapbox / Google Maps API
+- **Biometric:** Veriff / Onfido
+
+### Часова Шкала
+- **Фаза 4.1:** opBNB Setup (2-3 тижні)
+- **Фаза 4.2:** Greenfield Migration (2-3 тижні)
+- **Фаза 4.3:** AI Analytics (3-4 тижні)
+- **Фаза 4.4:** GPS/Biometric (2-3 тижні)
+
+**Загальний час:** 9-13 тижнів
+
+---
+
+## Фаза 5: Enterprise & Marketing (Майбутнє)
+
+### Мета
+Інтеграція з інституційними партнерами та масштабування через маркетинг.
+
+### Що буде реалізовано
+
+#### 1. Institutional Integrations
+- [ ] Binance Charity API integration
+- [ ] Diia (Ukrainian government) integration
+- [ ] NGO partnerships (Red Cross, UNICEF)
+- [ ] Corporate social responsibility programs
+- [ ] Grant applications
+
+#### 2. Multi-Chain Support
+- [ ] Polygon integration
+- [ ] Arbitrum integration
+- [ ] Cross-chain bridges
+- [ ] Unified wallet experience
+
+#### 3. ZK Proofs & Privacy
+- [ ] Zero-knowledge proofs для приватності донорів
+- [ ] Anonymous donations
+- [ ] Selective disclosure
+- [ ] Compliance з GDPR
+
+#### 4. Advanced Analytics & ML
+- [ ] Machine Learning для рекомендацій
+- [ ] Predictive modeling для успішності кампаній
+- [ ] A/B testing для UX
+- [ ] User segmentation
+
+#### 5. DAO Governance
+- [ ] Децентралізованое управління
+- [ ] Token-based voting
+- [ ] Community proposals
+- [ ] Treasury management
+
+#### 6. Marketing & Community
+- [ ] Social media campaigns
+- [ ] Influencer partnerships
+- [ ] Content marketing (blog, videos)
+- [ ] Community events
+- [ ] Ambassador program
+- [ ] PR & media outreach
+
+#### 7. LLM Integration
+- [ ] Google SGE інтеграція
+- [ ] ChatGPT Plugin
+- [ ] Claude API інтеграція
+- [ ] Custom AI-агент для платформи
+- [ ] Автоматичне генерування резюме кампаній
+- [ ] Рекомендації на основі AI
+
+### Технічний Стек
+- **ZK:** zk-SNARKs, zk-STARKs
+- **ML:** TensorFlow, scikit-learn
+- **DAO:** Aragon, Snapshot
+- **Marketing:** HubSpot, Mailchimp
+- **LLM:** OpenAI, Anthropic
+
+### Часова Шкала
+- **Фаза 5.1:** Institutional Integrations (4-6 тижнів)
+- **Фаза 5.2:** Multi-Chain (3-4 тижні)
+- **Фаза 5.3:** ZK Proofs (4-6 тижнів)
+- **Фаза 5.4:** Marketing (8-12 тижнів — паралельно з розробкою)
+
+**Загальний час:** 19-28 тижнів
+
+---
+
+## Фаза 6: Оптимізація Пошуку (Майбутнє)
 
 ### Планується
 - [ ] Hybrid Search (семантичний + keyword)
@@ -194,18 +367,6 @@
 - [ ] Personalization (врахування історії користувача)
 - [ ] Caching (Redis для швидкого доступу)
 - [ ] Monitoring (метрики та логування)
-
----
-
-## Фаза 4: Інтеграція з LLM (Майбутнє)
-
-### Планується
-- [ ] Google SGE інтеграція
-- [ ] ChatGPT Plugin
-- [ ] Claude API інтеграція
-- [ ] Custom AI-агент для платформи
-- [ ] Автоматичне генерування резюме кампаній
-- [ ] Рекомендації на основі AI
 
 ---
 
@@ -226,17 +387,36 @@
 - [ ] Frontend Search UI
 - [ ] AI-Agent Integration
 
-### Фаза 3 (Оптимізація) 📅
+### Фаза 3 (Mainnet Deploy & Git Integration) 📅
+- [ ] Mainnet Deployment
+- [ ] Backend - Smart Contract Integration
+- [ ] Git/GitHub Actions CI/CD
+- [ ] Security & Monitoring
+
+### Фаза 4 (Scaling & opBNB Migration) 📅
+- [ ] opBNB Migration
+- [ ] Binance Greenfield Integration
+- [ ] AI Analytics
+- [ ] GPS & Biometric Verification
+
+### Фаза 5 (Enterprise & Marketing) 📅
+- [ ] Institutional Integrations
+- [ ] Multi-Chain Support
+- [ ] ZK Proofs & Privacy
+- [ ] Advanced Analytics & ML
+- [ ] DAO Governance
+- [ ] Marketing & Community
+- [ ] LLM Integration
+
+### Фаза 6 (Оптимізація Пошуку) 📅
 - [ ] Hybrid Search
 - [ ] Reranking
 - [ ] Real-time Indexing
 - [ ] Multi-language Support
-
-### Фаза 4 (LLM Integration) 📅
-- [ ] Google SGE
-- [ ] ChatGPT Plugin
-- [ ] Claude API
-- [ ] Custom AI-агент
+- [ ] Analytics
+- [ ] Personalization
+- [ ] Caching
+- [ ] Monitoring
 
 ---
 
