@@ -1,0 +1,90 @@
+# Environment files
+aid-tracker-fe/.env.local
+backend/transparent-aid-be/.env
+backend/transparent-aid-be/.env.test
+blockchain/app/.env
+*.env
+*.env.local
+*.env.*.local
+
+# Dependencies
+node_modules/
+aid-tracker-fe/node_modules/
+backend/transparent-aid-be/node_modules/
+blockchain/app/node_modules/
+**/node_modules/
+**/bun.lockb
+**/package-lock.json
+**/pnpm-lock.yaml
+
+# Build outputs
+aid-tracker-fe/.next/
+aid-tracker-fe/vercel/
+backend/transparent-aid-be/dist/
+backend/transparent-aid-be/generated/
+blockchain/app/artifacts/
+blockchain/app/typechain-types/
+**/dist/
+**/.next/
+**/build/
+**/artifacts/
+**/typechain-types/
+**/generated/
+
+
+#docs 
+backend/docs
+backend/transparent-aid-be/docs
+aid-tracker-fe/docs
+blockchain/docs
+docs
+
+
+
+
+# Testing
+aid-tracker-fe/coverage/
+aid-tracker-fe/playwright-report/
+aid-tracker-fe/test-results/
+backend/transparent-aid-be/coverage/
+blockchain/app/coverage/
+blockchain/app/coverage.json
+blockchain/app/slither-results.json
+**/coverage/
+**/coverage.json
+**/playwright-report/
+**/test-results/
+**/slither-results.json
+
+# Cache
+aid-tracker-fe/.vercel/
+aid-tracker-fe/tsconfig.tsbuildinfo
+blockchain/app/cache/
+**/.cache/
+**/cache/
+**/tsconfig.tsbuildinfo
+**/.vercel/
+
+# Git repositories (nested)
+aid-tracker-fe/.git/
+blockchain/app/.git/
+backend/transparent-aid-be/.git/
+**/.git/
+
+# IDE
+.vscode/
+.idea/
+.windsurf
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
